@@ -21,8 +21,12 @@ Projets logiciels pour la création multimédia et graphique.
 - `scripts/` : squelette utilitaire (Utilitaires)
 - `assets/` : emplacement de ressources (Autre)
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+## Guides pratiques
+- [Tutoriel : réaliser une illustration avec Krita](TUTORIEL.md)
+- [Brief d’illustration réutilisable](templates/brief-illustration.md)
+
+Le dépôt fournit de la documentation et un modèle de brief; il ne contient pas
+de logiciel de dessin ni d’illustrations de tiers.
 
 ## Classement et suivi
 
